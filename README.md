@@ -1,16 +1,22 @@
-## Hi there 👋
+<div align="center">
+  
 
-<!--
-**KillahQueenStand/KillahQueenStand** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ <img src=https://64.media.tumblr.com/95730e619321c195adc99c026a6778cb/8f53f32c1d731c14-5f/s640x960/8c60bd850ab6f7366564ef1e3e04610dcaff867e.gifv width="1000" height="100" alt="Line">
+<div align="center">
+  
+![](https://komarev.com/ghpvc/?username=KillahQueenStand&color=FFC0CB&label=⚔️)
 
-Here are some ideas to get you started:
+ 「キラークイーン」は既にお前に触れている。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<div align="center">
+
+<img src=https://i.pinimg.com/736x/b6/b0/57/b6b057d03ec3b5badd2742b3aa8469b2.jpg width="490" height="370" alt="killerqueen">
+
+ <div align="center">
+
+
+
+<img src=https://64.media.tumblr.com/95730e619321c195adc99c026a6778cb/8f53f32c1d731c14-5f/s640x960/8c60bd850ab6f7366564ef1e3e04610dcaff867e.gifv width="1000" height="100" alt="Line">
+
+ 
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31iiycnjt6vbhhzzlewwc5dd73sa&cover_image=true&theme=novatorem&show_offline=true&background_color=121212&interchange=false&profanity=false&bar_color=53b14f&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
